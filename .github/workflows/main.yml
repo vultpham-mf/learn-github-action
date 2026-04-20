@@ -1,0 +1,14 @@
+name: vu hehe
+
+run-name: ${{github.actor}} is running vu hehe
+
+jobs:
+  test-hehe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: npm install -g bats
+      - run: bats -v
