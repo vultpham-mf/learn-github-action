@@ -2,6 +2,8 @@ name: vu hehe
 
 run-name: ${{github.actor}} is running vu hehe
 
+on: workflow_dispatch
+
 jobs:
   test-hehe:
     runs-on: ubuntu-latest
